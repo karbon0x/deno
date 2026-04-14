@@ -15,5 +15,5 @@ path = "lib.rs"
 
 [dependencies]
 deno_core = { version = "0.80.1", path = "../../core" }
-rand = "0.8.3"
+rand = "0.9.3"
 
